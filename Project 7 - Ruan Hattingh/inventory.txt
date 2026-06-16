@@ -1,0 +1,5 @@
+Laptop|Computers|12999|5
+Mouse|Accessories|349|20
+Keyboard|Accessories|599|10
+Headset|Audio|400.0|28
+Mouse pad|Accessories|150.00|5
